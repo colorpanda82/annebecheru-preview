@@ -556,8 +556,23 @@ html:has(body.essay){overflow-x:clip}
 .svgc .gl{stroke:var(--hair);stroke-width:1}.svgc .zl{stroke:var(--slate);stroke-width:1.5}
 .svgc .tx{fill:var(--slate);font:13px Figtree,sans-serif}.svgc .vv2{fill:var(--ink);font:600 13px Figtree,sans-serif}
 .svgc .an{stroke:#7A8094;stroke-dasharray:3 4}.svgc .an-t{fill:var(--slate)}
+/* flow diagrams */
+.flow{list-style:none;margin:4px 0 0;padding:0;display:flex;align-items:flex-start;gap:6px}
+.flow .fs{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:10px;margin:0;padding:0}
+.flow .fb{width:100%;box-sizing:border-box;min-height:76px;border-radius:10px;padding:12px 10px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:3px;border:1.5px solid transparent}
+.flow .fb b{font:600 15px/1.25 "Hanken Grotesk",Figtree,sans-serif}
+.flow .fb small{font-size:12.5px;line-height:1.3;opacity:.85}
+.flow .fb.lime{color:#0E1830}.flow .fb.navy{color:var(--paper)}
+.flow .fb.plain{background:transparent;border-color:var(--hair);color:var(--ink)}
+.flow .fv{font:600 13px/1.35 Figtree,sans-serif;color:var(--ink);text-align:center}
+.flow .fv.hl{background:#C9D62A;color:#0E1830;border-radius:5px;padding:3px 8px}
+.flow .fa{flex:0 0 22px;margin:0;padding:0;align-self:flex-start;height:76px;display:flex;align-items:center}
+.flow .fa svg{width:22px;height:22px;display:block}
 .alt{display:none}
 @media (max-width:620px){
+  .flow{flex-direction:column;align-items:stretch;gap:4px}
+  .flow .fa{flex-basis:auto;height:24px;align-self:center}.flow .fa svg{transform:rotate(90deg)}
+  .flow .fb{min-height:0}
   .ch{padding:16px 14px 12px}
   .hb .r{grid-template-columns:1fr;gap:4px 0;margin:0 0 14px}
   .svgwrap{display:none}.alt{display:block}
@@ -578,7 +593,7 @@ html:has(body.essay){overflow-x:clip}
 <button type="button" class="rail-fab" aria-expanded="false" aria-controls="rail"><span class="ic" aria-hidden="true"><i></i><i></i><i></i></span> <span id="fabl">Chapters</span></button>
 <main class="cmain">
 <section class="chap ov" id="overview" data-i="0" data-label="Overview · 3 min">
-  <header class="cover"><span class="eyebrow">Essay</span><h1>Mimetic desire: why we want what others want, with data</h1><p class="byline">By <a href="https://annebecheru.com/">Anne Becheru</a>, founder of <a href="https://brave-new.com/">Brave New Media</a>.</p><p class="meta"><span>Published <time datetime="2026-11-03"><b>3 Nov 2026</b></time> · Updated <time datetime="2026-11-09"><b>9 Nov 2026</b></time></span><i class="dot"></i><span>18 min read</span></p>
+  <header class="cover"><span class="eyebrow">Essay</span><h1>Mimetic desire: why we want what others want, with data</h1><p class="byline">By <a href="https://annebecheru.com/">Anne Becheru</a>, founder of <a href="https://brave-new.com/">Brave New Media</a>.</p><p class="meta"><span>Published <time datetime="2026-11-03"><b>3 Nov 2026</b></time> · Updated <time datetime="2026-11-09"><b>9 Nov 2026</b></time></span><i class="dot"></i><span>19 min read</span></p>
   <div class="acts"><a class="btn" href="#what-mimetic-desire-is">Start chapter 1 →</a><a class="btn ghost" href="#key-findings">Key findings ↓</a></div></header>
   <div class="intro"><p><strong>Mimetic desire is the idea that people learn what to want by copying the desires of others, rather than by judging things purely on their own merits.</strong> The French thinker René Girard first set it out in <em>Mensonge romantique et vérité romanesque</em> (1961), published in English as <em>Deceit, Desire, and the Novel</em> (1965). He called it "triangular" desire at first and later "mimetic" desire.<a class="fn" href="#ref-1">[1]</a> The idea explains a lot of buying behaviour that a simple price-and-features model cannot: the busy restaurant that gets busier, the brand everyone suddenly wants, the expensive option that sells better than the cheap one.</p>
 <p>This essay brings together four bodies of evidence. The first is an experiment with 14,341 people that showed how visible popularity reshapes a market.<a class="fn" href="#ref-2">[2]</a> The second is a brain-scan study of how price changes the experience of the same product.<a class="fn" href="#ref-3">[3]</a> The third is a crawl of about 11,000 shopping websites that counted fake popularity and fake scarcity signals.<a class="fn" href="#ref-4">[4]</a> The fourth is our own study of how unequally public attention is shared among the brands in nine markets, and how attention moves when a famous "model" points at someone. We close with a framework, the Honest Desire Ladder, and a step-by-step method.</p>
@@ -724,13 +739,14 @@ html:has(body.essay){overflow-x:clip}
   <section class="next"><h2>Your next step</h2><p>This week, open your homepage and list every claim of popularity, limit or quality on it, with its source next to each one. Anything you cannot source, cut or fix. Anything you can source but are not showing, add. Then ask who each testimonial is a model for, and whether that is the buyer you want next.</p>
 <p>If you want a team to do this across every market you sell to, start with the <a href="https://brave-new.com/audit/">Brave New audit</a>. For a weekly read on how money, risk and desire show up in business, subscribe to <a href="https://brave-new.com/journal/">The Brave New Business Journal</a>.</p>
 <p><em>Brave New Media is a marketing agency that builds AI flows to help companies scale their ideas, grow their customer base and expand into new markets, with experience across supply chain and manufacturing.</em></p></section><section class="seealso"><h2>See also</h2><ul>
+<li><a href="/annebecheru-preview/writing/the-anatomy-of-desire/">The anatomy of desire</a>, the companion essay on how people decide what to buy before they start shopping</li>
 <li><a href="https://bravenewhive.com/readings/influence-cialdini/">Influence by Robert Cialdini</a>, Brave New Hive</li>
 <li><a href="https://bravenewhive.com/branding/loss-aversion-in-marketing/">Loss aversion in marketing</a>, Brave New Hive</li>
 <li><a href="https://bravenewhive.com/branding/the-coke-pepsi-study/">The Coke and Pepsi study</a>, Brave New Hive</li>
 <li><a href="https://bravenewhive.com/branding/somatic-markers/">Somatic markers</a>, Brave New Hive</li>
 <li><a href="https://bravenewhive.com/readings/alchemy-rory-sutherland/">Alchemy by Rory Sutherland</a>, Brave New Hive</li>
 <li><a href="https://brave-new.com/journal/">The Brave New Business Journal</a>, weekly thinking on business, money and AI</li>
-</ul></section><nav class="pn" aria-label="More essays"><a class="pv" href="/annebecheru-preview/writing/taste-in-the-ai-era/"><small>Previous essay</small><span>Taste in the AI era</span></a><a class="nx" href="/annebecheru-preview/writing/the-science-of-virality/"><small>Next essay</small><span>The science of virality</span></a></nav>
+</ul></section><nav class="pn" aria-label="More essays"><a class="pv" href="/annebecheru-preview/writing/the-anatomy-of-desire/"><small>Previous essay</small><span>The anatomy of desire</span></a><a class="nx" href="/annebecheru-preview/writing/the-science-of-virality/"><small>Next essay</small><span>The science of virality</span></a></nav>
 </section>
 <section class="chap refs" id="references" data-i="12" data-label="References">
   <h2>References</h2><p class="ref" id="ref-1"><span>1.</span> Imitatio. "Girard's works": <em>Mensonge romantique et vérité romanesque</em> (Grasset, 1961); <em>Deceit, Desire, and the Novel</em>, trans. Y. Freccero (Johns Hopkins University Press, 1965). <a href="https://www.imitatio.org/girards-works-1">imitatio.org</a></p><p class="ref" id="ref-2"><span>2.</span> Salganik, M. J., Dodds, P. S. and Watts, D. J. "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market." <em>Science</em> 311(5762), 2006, pp. 854-856. <a href="https://pdodds.w3.uvm.edu/research/papers/years/2006/salganik2006a.pdf">pdodds.w3.uvm.edu</a></p><p class="ref" id="ref-3"><span>3.</span> Plassmann, H., O'Doherty, J., Shiv, B. and Rangel, A. "Marketing actions can modulate neural representations of experienced pleasantness." <em>PNAS</em> 105(3), 2008, pp. 1050-1054. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2242704/">pmc.ncbi.nlm.nih.gov</a></p><p class="ref" id="ref-4"><span>4.</span> Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M. and Narayanan, A. "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites." <em>Proceedings of the ACM on Human-Computer Interaction</em> 3 (CSCW), 2019. <a href="https://arxiv.org/abs/1907.07032">arxiv.org</a></p><p class="ref" id="ref-5"><span>5.</span> Veblen, T. <em>The Theory of the Leisure Class.</em> 1899. <a href="https://www.gutenberg.org/ebooks/833">gutenberg.org</a></p><p class="ref" id="ref-6"><span>6.</span> US Federal Trade Commission. <em>Bringing Dark Patterns to Light.</em> Staff report, September 2022. <a href="https://www.ftc.gov/reports/bringing-dark-patterns-light">ftc.gov</a></p><p class="ref" id="ref-7"><span>7.</span> Skretta, D. "Taylor Swift turns out to see Travis Kelce, Kansas City Chiefs play Chicago Bears." Associated Press, 24 September 2023. <a href="https://www.ksat.com/entertainment/2023/09/24/taylor-swift-turns-out-to-see-travis-kelce-kansas-city-chiefs-play-chicago-bears/">ksat.com</a></p><p class="ref" id="ref-8"><span>8.</span> Brave New Media. Attention concentration in nine Wikipedia categories (2025 pageviews) and model effect study, 3 November 2026. Data and scripts published with this essay.</p>

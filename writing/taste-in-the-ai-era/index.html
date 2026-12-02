@@ -555,8 +555,23 @@ html:has(body.essay){overflow-x:clip}
 .svgc .gl{stroke:var(--hair);stroke-width:1}.svgc .zl{stroke:var(--slate);stroke-width:1.5}
 .svgc .tx{fill:var(--slate);font:13px Figtree,sans-serif}.svgc .vv2{fill:var(--ink);font:600 13px Figtree,sans-serif}
 .svgc .an{stroke:#7A8094;stroke-dasharray:3 4}.svgc .an-t{fill:var(--slate)}
+/* flow diagrams */
+.flow{list-style:none;margin:4px 0 0;padding:0;display:flex;align-items:flex-start;gap:6px}
+.flow .fs{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:10px;margin:0;padding:0}
+.flow .fb{width:100%;box-sizing:border-box;min-height:76px;border-radius:10px;padding:12px 10px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:3px;border:1.5px solid transparent}
+.flow .fb b{font:600 15px/1.25 "Hanken Grotesk",Figtree,sans-serif}
+.flow .fb small{font-size:12.5px;line-height:1.3;opacity:.85}
+.flow .fb.lime{color:#0E1830}.flow .fb.navy{color:var(--paper)}
+.flow .fb.plain{background:transparent;border-color:var(--hair);color:var(--ink)}
+.flow .fv{font:600 13px/1.35 Figtree,sans-serif;color:var(--ink);text-align:center}
+.flow .fv.hl{background:#C9D62A;color:#0E1830;border-radius:5px;padding:3px 8px}
+.flow .fa{flex:0 0 22px;margin:0;padding:0;align-self:flex-start;height:76px;display:flex;align-items:center}
+.flow .fa svg{width:22px;height:22px;display:block}
 .alt{display:none}
 @media (max-width:620px){
+  .flow{flex-direction:column;align-items:stretch;gap:4px}
+  .flow .fa{flex-basis:auto;height:24px;align-self:center}.flow .fa svg{transform:rotate(90deg)}
+  .flow .fb{min-height:0}
   .ch{padding:16px 14px 12px}
   .hb .r{grid-template-columns:1fr;gap:4px 0;margin:0 0 14px}
   .svgwrap{display:none}.alt{display:block}
@@ -729,7 +744,7 @@ html:has(body.essay){overflow-x:clip}
 <li><a href="https://bravenewhive.com/branding/processing-fluency-in-marketing/">Processing fluency in marketing</a>, Brave New Hive</li>
 <li><a href="https://bravenewhive.com/branding/the-branding-canon/">The branding canon</a>, Brave New Hive</li>
 <li><a href="https://brave-new.com/journal/">The Brave New Business Journal</a>, weekly thinking on business, money and AI</li>
-</ul></section><nav class="pn" aria-label="More essays"><a class="pv" href="/annebecheru-preview/writing/strategy-in-the-ai-era/"><small>Previous essay</small><span>Strategy in the AI era</span></a><a class="nx" href="/annebecheru-preview/writing/the-economics-of-desire/"><small>Next essay</small><span>The economics of desire</span></a></nav>
+</ul></section><nav class="pn" aria-label="More essays"><a class="pv" href="/annebecheru-preview/writing/strategy-in-the-ai-era/"><small>Previous essay</small><span>Strategy in the AI era</span></a><a class="nx" href="/annebecheru-preview/writing/the-anatomy-of-desire/"><small>Next essay</small><span>The anatomy of desire</span></a></nav>
 </section>
 <section class="chap refs" id="references" data-i="12" data-label="References">
   <h2>References</h2><p class="ref" id="ref-1"><span>1.</span> Doshi, A. R. and Hauser, O. P. "Generative AI enhances individual creativity but reduces the collective diversity of novel content." Science Advances 10(28), eadn5290, 12 July 2024. <a href="https://www.science.org/doi/10.1126/sciadv.adn5290">science.org/doi/10.1126/sciadv.adn5290</a></p><p class="ref" id="ref-2"><span>2.</span> Dell'Acqua, F., McFowland, E., Mollick, E., Lifshitz-Assaf, H., Kellogg, K. C., Rajendran, S., Krayer, L., Candelon, F. and Lakhani, K. R. "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality." Harvard Business School Working Paper 24-013, 2023. <a href="https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf">mitsloan.mit.edu</a></p><p class="ref" id="ref-3"><span>3.</span> Padmakumar, V. and He, H. "Does Writing with Language Models Reduce Content Diversity?" ICLR 2024. <a href="https://arxiv.org/abs/2309.05196">arxiv.org/abs/2309.05196</a></p><p class="ref" id="ref-4"><span>4.</span> Google Search Central. "Google Search's guidance about AI-generated content." 8 February 2023. <a href="https://developers.google.com/search/blog/2023/02/google-search-and-ai-content">developers.google.com</a></p><p class="ref" id="ref-5"><span>5.</span> Porter, M. E. "What Is Strategy?" Harvard Business Review, November to December 1996. <a href="https://hbr.org/1996/11/what-is-strategy">hbr.org/1996/11/what-is-strategy</a></p><p class="ref" id="ref-6"><span>6.</span> Brave New Media. Homepage copy scan of 91 US mid-cap industrial company websites, 3 November 2026. Data published with this essay.</p><p class="ref" id="ref-7"><span>7.</span> Nelson, K. "Rick Rubin's stripped down approach to making music." CBS News, 15 January 2023. <a href="https://www.cbsnews.com/news/rick-rubin-anderson-cooper-60-minutes-interview-2023-01-15/">cbsnews.com</a></p>

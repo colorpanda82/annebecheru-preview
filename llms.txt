@@ -19,6 +19,7 @@
 - [Productized services: the data on selling work, not hours, as AI speeds up the hour](https://annebecheru.com/writing/sell-work-not-hours/): Productized services explained with data: how much AI cuts task time, what clients pay for professional services since 2019, and a ladder from hours to packages.
 - [Business strategy in the AI era: what the data says, and what 67 industrial homepages reveal](https://annebecheru.com/writing/strategy-in-the-ai-era/): Business strategy in the AI era, with data: 88% of firms use AI but 39% see any profit impact, and 16% of 67 industrial homepage headlines name the offer.
 - [Taste in the age of AI: why generic copy wins nothing, and what 64 industrial websites reveal](https://annebecheru.com/writing/taste-in-the-ai-era/): Taste in the age of AI, backed by data: AI lifts each writer but makes work more alike, and 80% of 64 industrial homepages lean on the same stock terms.
+- [The anatomy of desire: how people decide what to buy before they start shopping](https://annebecheru.com/writing/the-anatomy-of-desire/): Research on 1.2 million purchase journeys says 84% of purchases go to a brand the buyer already leaned towards. What desire is made of, and what to do with it.
 - [Mimetic desire: why we want what others want, with data](https://annebecheru.com/writing/the-economics-of-desire/): Mimetic desire means we want what others want. The research on social proof, price and scarcity, plus our data on how unequally attention spreads in markets.
 - [How to go viral: what the research and 26 viral spikes show](https://annebecheru.com/writing/the-science-of-virality/): How to go viral, explained with data: what makes content shareable, why most shares never spread, and how fast attention fades across 26 viral spikes.
 - [Generative engine optimization: what AI says about you, and what 91 industrial websites reveal](https://annebecheru.com/writing/what-ai-says-about-you/): Generative engine optimization explained with data: how AI answers cut clicks, what makes a source quotable, and a scan of 91 industrial websites.
@@ -27,9 +28,9 @@
 
 - [AI classes](https://annebecheru.com/ai-classes/): hands-on AI classes for companies, teams, organisations and entrepreneurs
 - [The curriculum: 11 modules](https://annebecheru.com/ai-classes/curriculum/)
-- [Why company AI training fails, and what works instead](https://annebecheru.com/ai-classes/why-ai-training-fails/): 2026 data, 14 sources
+- [Why company AI training fails, and what works instead](https://annebecheru.com/ai-classes/why-ai-training-fails/): 2026 data, 13 sources
 - [AI classes FAQ](https://annebecheru.com/ai-classes/faq/)
-- [Case study: teaching AI at ASE Bucharest, November 2026](https://annebecheru.com/ai-classes/case-study-ase/)
+- [Case study: bringing AI to the faculties, November 2026](https://annebecheru.com/ai-classes/case-study/)
 - [Your first AI hire: a free 10-step guide](https://annebecheru.com/ai-classes/your-first-ai-hire/)
 
 ## Legal
