@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/wordmark-scene.C_LEFvmj.js","_astro/bee.D0a6aoj2.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DygEbaNj.js";var t=document.querySelector(`[data-wordmark]`);if(t){let n=new IntersectionObserver(r=>{r[0].isIntersecting&&(n.disconnect(),e(()=>import(`./wordmark-scene.C_LEFvmj.js`).then(e=>e.mount(t)),__vite__mapDeps([0,1])))},{rootMargin:`700px`});n.observe(t)}

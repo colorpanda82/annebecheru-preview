@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-find] input`),t=location.pathname.split(`/`).filter(Boolean).pop()??``;if(e&&t!==`404`&&!t.includes(`.`))try{e.value=decodeURIComponent(t).replace(/[^\p{L}\p{N}]+/gu,` `).trim().slice(0,60)}catch{}

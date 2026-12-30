@@ -1,0 +1,73 @@
+# brave-new.com
+#
+# AI crawler policy is DELIBERATELY PERMISSIVE, and that is a business call
+# rather than a default. Brave New sells strategy-led B2B positioning and
+# publishes about answer-engine visibility; being quotable by the engines that
+# answer "who should we hire for this" is the point. Blocking them would
+# protect copy that exists to be found.
+#
+# Named explicitly rather than left to the wildcard so the decision is visible
+# and reversible in one place. To opt out of any single engine, change its
+# Allow to Disallow. To opt out of AI training while staying citable in live
+# answers, disallow the training crawlers (CCBot, Google-Extended,
+# Applebot-Extended) and keep the retrieval ones (OAI-SearchBot,
+# ChatGPT-User, PerplexityBot, Claude-User).
+
+User-agent: *
+Allow: /
+
+# The CMS. Not secret, and Netlify Identity gates it anyway, but it is a
+# JavaScript shell with no content: nothing for a crawler to index and nothing
+# an answer engine could usefully quote. It is absent from the sitemap for the
+# same reason. Stated here as well because a sitemap says what to crawl, not
+# what to leave alone, and /admin/ is reachable by guess.
+Disallow: /admin/
+
+# Retrieval and citation: these fetch a page to answer a live question and
+# generally attribute the source. Highest value, lowest cost.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Indexing crawlers that build the corpus those answers draw on.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Common Crawl. Not an answer engine itself, but a corpus many models train
+# from, which makes it the slowest-feedback and least attributable of the set.
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://brave-new.com/sitemap-index.xml

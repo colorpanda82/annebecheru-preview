@@ -13,8 +13,7 @@
         '<div class="cb-row">',
           '<div class="cb-copy">',
             '<strong>Cookie preferences</strong>',
-            '<p>We use analytics and marketing cookies to understand how visitors find and use this site.',
-            ' Essential cookies are always active.',
+            '<p>We use analytics and marketing cookies to see how visitors find and use this site.',
             ' <a href="/annebecheru-preview/privacy/">Privacy &amp; Cookie Policy</a></p>',
           '</div>',
           '<div class="cb-btns">',
@@ -195,8 +194,16 @@
       if (stored) {
         this._apply(stored); 
       } else {
-        var self = this;
-        setTimeout(function () { self._show(); }, 700);
+        // Asked after the first scroll, as on bravenewhive.com, so the box never covers the headline on
+        // arrival. Nothing is loaded before the answer. A page too short to scroll asks at once.
+        var self = this, room = function () { return d.documentElement.scrollHeight - w.innerHeight; };
+        var ask = function () {
+          if (w.scrollY < Math.min(w.innerHeight * 0.35, room() * 0.5)) return;
+          w.removeEventListener('scroll', ask);
+          if (!self.stored()) self._show();
+        };
+        w.addEventListener('scroll', ask, { passive: true });
+        setTimeout(function () { if (room() < 40 || w.scrollY > 0) ask(); }, 700);
       }
     }
   };

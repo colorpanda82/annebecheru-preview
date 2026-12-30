@@ -1,0 +1,1 @@
+function e(e,t={}){if(typeof window>`u`)return;let n=window;if(typeof n.bnmTrack==`function`){n.bnmTrack(e,t);return}n.__bnmPending=n.__bnmPending||[],n.__bnmPending.push([e,t])}export{e as t};

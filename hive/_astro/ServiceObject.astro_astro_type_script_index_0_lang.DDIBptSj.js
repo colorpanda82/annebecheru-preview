@@ -1,0 +1,1 @@
+var e=new IntersectionObserver(t=>{for(let n of t)n.isIntersecting&&(n.target.classList.add(`built`),e.unobserve(n.target))},{threshold:.5});document.querySelectorAll(`[data-object]`).forEach(t=>{t.classList.add(`waits`),e.observe(t)});

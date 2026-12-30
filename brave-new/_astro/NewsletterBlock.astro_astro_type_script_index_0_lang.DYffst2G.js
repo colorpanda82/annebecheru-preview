@@ -1,0 +1,1 @@
+import{o as e}from"./motion.lD0lAiKH.js";document.querySelectorAll(`[data-fan]`).forEach(t=>{e(t.closest(`section`)??t,t,9)});

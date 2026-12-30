@@ -1,3 +1,7 @@
-# annebecheru.com preview
+# Review copies of three websites
 
-Review copy of the site for Anne. Not indexed (robots.txt and noindex). The live site will be annebecheru.com.
+Built output only. Not indexed (robots.txt and noindex), forms and analytics are off.
+
+- annebecheru.com: https://colorpanda82.github.io/annebecheru-preview/
+- brave-new.com: https://colorpanda82.github.io/annebecheru-preview/brave-new/
+- bravenewhive.com: https://colorpanda82.github.io/annebecheru-preview/hive/

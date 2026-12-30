@@ -2,7 +2,8 @@
 
 > AI marketer, founder of Brave New and the Brave New Hive, investor. Essays on story, price, risk and AI, each built on public data and our own research.
 
-- [Home](https://annebecheru.com/): who Anne is, the vision, the orchestra, principles, work, FAQ
+- [Home](https://annebecheru.com/): what Anne does, the vision, the orchestra, work and quotes
+- [About Anne](https://annebecheru.com/about/): her path, principles, questions people ask
 - [All essays](https://annebecheru.com/writing/)
 
 ## Essays

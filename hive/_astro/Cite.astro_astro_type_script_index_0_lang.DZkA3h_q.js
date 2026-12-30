@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-cite-copy]`),t=document.querySelector(`[data-cite]`);if(e&&t&&navigator.clipboard){let n=e.querySelector(`span`);e.hidden=!1,e.addEventListener(`click`,()=>{navigator.clipboard.writeText(t.textContent.trim()).then(()=>{n.textContent=`Copied`,setTimeout(()=>{n.textContent=`Copy`},1800)}).catch(()=>{getSelection()?.selectAllChildren(t)})})}
