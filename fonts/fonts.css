@@ -1,128 +1,128 @@
 @font-face {
-  font-family: 'Figtree';
+  font-family: 'Anne Hand';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(/annebecheru-preview/fonts/figtree-normal-400-latin-ext.woff2) format('woff2');
+  src: url(/annebecheru-preview/fonts/anne-hand.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(/annebecheru-preview/fonts/figtree-latin-ext.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
   font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(/annebecheru-preview/fonts/figtree-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Becheru Gothic';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(/annebecheru-preview/fonts/figtree-normal-400-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Figtree';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/figtree-normal-500-latin-ext.woff2) format('woff2');
+  src: url(/annebecheru-preview/fonts/becheru-gothic-latin-ext.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: 'Figtree';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/figtree-normal-500-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Figtree';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/figtree-normal-600-latin-ext.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Figtree';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/figtree-normal-600-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Hanken Grotesk';
+  font-family: 'Becheru Gothic';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-400-latin-ext.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Hanken Grotesk';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-400-latin.woff2) format('woff2');
+  src: url(/annebecheru-preview/fonts/becheru-gothic-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: 'Hanken Grotesk';
+  font-family: 'Crimson Pro';
   font-style: normal;
-  font-weight: 500;
+  font-weight: 200 900;
   font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-500-latin-ext.woff2) format('woff2');
+  src: url(/annebecheru-preview/fonts/crimson-pro-latin-ext.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: 'Hanken Grotesk';
+  font-family: 'Crimson Pro';
   font-style: normal;
-  font-weight: 500;
+  font-weight: 200 900;
   font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-500-latin.woff2) format('woff2');
+  src: url(/annebecheru-preview/fonts/crimson-pro-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: 'Hanken Grotesk';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-600-latin-ext.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Hanken Grotesk';
-  font-style: normal;
-  font-weight: 600;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-600-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Hanken Grotesk';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-700-latin-ext.woff2) format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Hanken Grotesk';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(/annebecheru-preview/fonts/hanken-grotesk-normal-700-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Instrument Serif';
+  font-family: 'Crimson Pro';
   font-style: italic;
-  font-weight: 400;
+  font-weight: 200 900;
   font-display: swap;
-  src: url(/annebecheru-preview/fonts/instrument-serif-italic-400-latin-ext.woff2) format('woff2');
+  src: url(/annebecheru-preview/fonts/crimson-pro-italic-latin-ext.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: 'Instrument Serif';
+  font-family: 'Crimson Pro';
   font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(/annebecheru-preview/fonts/crimson-pro-italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Sofia Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/annebecheru-preview/fonts/sofia-condensed-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Sofia Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(/annebecheru-preview/fonts/sofia-condensed-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Sofia Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAFcAAoAAAAAAqwAAAETAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAANAowSAE2AiQDBgsGAAQgBXsHMRsHAgAuDmw6dcErwiAaA+OMzSAO69c9iOd/P9l59z8RJsjC6H/BUBY0rjRbsgSZ//9zu2+OR+oyeCNNQkVUpvXHSImUwCETPf9uoOHRk70A6bFrs9MSCAyThOICwUADvC0OuD3h6w6PiZ7IYk90Fb1uhNXfTXMx8enAftmxOHkFxsRNjwgGNqLCRjJBa8V+cc52PE4IQEAjWLACaEBa6RH4no260SpnjJfhPkYIFIrzUciPUv01UXzC73Vl0TuMsyBgCCi6sihIQYEAABWGAyEWAUwAhfZGoKygQNytRNURlCmtjnj6bA/TdpxTeO/Rb1L/AdvR0YLO5nCchHR7E1MLe1ULK769CYcgVaESnTjOKZwHAAAA) format('woff2');
+  unicode-range: U+2192;
+}
+@font-face {
+  font-family: 'Figtree';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAFcAAoAAAAAAqwAAAETAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAANAowSAE2AiQDBgsGAAQgBXsHMRsHAgAuDmw6dcErwiAaA+OMzSAO69c9iOd/P9l59z8RJsjC6H/BUBY0rjRbsgSZ//9zu2+OR+oyeCNNQkVUpvXHSImUwCETPf9uoOHRk70A6bFrs9MSCAyThOICwUADvC0OuD3h6w6PiZ7IYk90Fb1uhNXfTXMx8enAftmxOHkFxsRNjwgGNqLCRjJBa8V+cc52PE4IQEAjWLACaEBa6RH4no260SpnjJfhPkYIFIrzUciPUv01UXzC73Vl0TuMsyBgCCi6sihIQYEAABWGAyEWAUwAhfZGoKygQNytRNURlCmtjnj6bA/TdpxTeO/Rb1L/AdvR0YLO5nCchHR7E1MLe1ULK769CYcgVaESnTjOKZwHAAAA) format('woff2');
+  unicode-range: U+2192;
+}
+@font-face {
+  font-family: 'Crimson Pro';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAFcAAoAAAAAAqQAAAEVAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAANAosSAE2AiQDBgsGAAQgBXgHMRsEAiAuB+wm/DNxndWYVVUVcxgk/nGorx6Jh4+j9v7/e9642wm2kx4XYGETeHhavoQJBRZojcd7dO7viWKg4yiQ5sxvxYEMaQX5Xw88+Qbimb0A4kmE4/3G8Q288AC0+DyILjDINQ8D3YS7jQ0RPK6CTtAq6Lqqg6CpQeQAnCuHOy5X+6gD3+UZicJCCSw0HKChITjc7Qc9FgBI0ECihwmgAchG6wG4Py8Lr07/Lff7MUoABILP+uvR/07VL7ycvh+O3XFy/KEkCJrid2gWaF7UAe4AUk+CBABAw5kAYYwAqW2sRKMrrK1SSyPb5aGFnF/mXiO/pL6BQqfTgLjEcReDeDawpMxgouwaHAYview9cX6ZWQAA) format('woff2');
+  unicode-range: U+2192;
+}
+@font-face {
+  font-family: 'Crimson Pro';
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAFcAAoAAAAAAqQAAAEVAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAANAosSAE2AiQDBgsGAAQgBXgHMRsEAiAuB+wm/DNxndWYVVUVcxgk/nGorx6Jh4+j9v7/e9642wm2kx4XYGETeHhavoQJBRZojcd7dO7viWKg4yiQ5sxvxYEMaQX5Xw88+Qbimb0A4kmE4/3G8Q288AC0+DyILjDINQ8D3YS7jQ0RPK6CTtAq6Lqqg6CpQeQAnCuHOy5X+6gD3+UZicJCCSw0HKChITjc7Qc9FgBI0ECihwmgAchG6wG4Py8Lr07/Lff7MUoABILP+uvR/07VL7ycvh+O3XFy/KEkCJrid2gWaF7UAe4AUk+CBABAw5kAYYwAqW2sRKMrrK1SSyPb5aGFnF/mXiO/pL6BQqfTgLjEcReDeDawpMxgouwaHAYview9cX6ZWQAA) format('woff2');
+  unicode-range: U+2192;
+}
+@font-face {
+  font-family: 'Becheru Gothic';
+  font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(/annebecheru-preview/fonts/instrument-serif-italic-400-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  src: url(data:font/woff2;base64,d09GMgABAAAAAAFYAAoAAAAAArwAAAEOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAANAo4SgE2AiQDBgsGAAQgBYEBBzEbDwIAngd2jJgYTbsTnSK2eHja79u5M+vaPFSXLGrvr2AlQG1UStAcAPxvAMn6/00TBOvt6XELOOJYk8TjthQjCjig2s4H/q43TNKcmvIol+J3Oe/Hd+XKOOkB00Zv9ljPR8g9ftZvJGS0yQJtyvSgTJmgt2eX/CQAJFCGhBq0AMoAqaxiLxpdbl2cb16N8/7jvX5ldfVYRU7U1wOBYOH3wtZR48Sq5H/wbbDQm9CYS+kXsgSCvvi+if/PJYF6kfcxIZDUSMAIq1BmSIDQggBJpRZZlFULA7rlnjSY3B+GRfH0ccOhH6VGzXr06EKPWYXCkw89zt0oeXbvxGerLlx5Q6KQhCoRqeakKJ4+5gIAAAA=) format('woff2');
+  unicode-range: U+2192;
 }
