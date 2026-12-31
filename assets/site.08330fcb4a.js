@@ -43,15 +43,16 @@
     root.style.setProperty('--sw', `${innerWidth - root.clientWidth}px`); root.classList.add('booking'); book.showModal();
   });
 
-  /* A link to another page opens in a new tab, so the page a reader was on stays open (Cristian, 31 Dec 2026). The menus, the logo and the
-     footer stay in the same tab (SAME), and so do jumps within a page, email and phone links, and the booking window. */
-  const SAME = '.top, .sheet, .foot, .abar, .fixcta, .crumbs, .back, .skip, [data-book], .book';
-  const note = document.createElement('span'), flat = (p) => p.replace(/\/(index\.html)?$/, '');
+  /* A link to another website opens in a new tab; a link within this site opens in the same one (Cristian, 31 Dec 2026). The menus, the logo
+     and the footer always stay in the same tab (SAME), and the booking link opens its window. rel="external" marks another site on the same
+     address, as in the GitHub previews, where all three sites share one. */
+  const SAME = '.top, .sheet, .foot, [data-book], .book';
+  const note = document.createElement('span');
   note.id = 'new-tab-note'; note.hidden = true; note.textContent = 'Opens in a new tab'; document.body.append(note);
   const away = (box) => $$('a[href]', box).forEach((l) => {
     if (!l.target) {
       if (l.closest(SAME) || l.hasAttribute('download') || !/^https?:$/.test(l.protocol)) return;
-      if (l.origin === location.origin && flat(l.pathname) === flat(location.pathname)) return;
+      if (l.origin === location.origin && !l.relList.contains('external')) return;
       l.target = '_blank'; l.relList.add('noopener');
     }
     if (l.target === '_blank' && !/new tab/i.test(l.textContent)) l.setAttribute('aria-describedby', `${l.getAttribute('aria-describedby') || ''} new-tab-note`.trim());
