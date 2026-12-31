@@ -1,0 +1,1 @@
+var e=document.querySelector(`[data-audit-page]`);e&&(e.classList.add(`waits`),new IntersectionObserver((t,n)=>{t.some(e=>e.isIntersecting)&&(e.classList.add(`built`),n.disconnect())},{threshold:.45}).observe(e));

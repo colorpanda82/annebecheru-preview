@@ -1,0 +1,1 @@
+import{r as e}from"./motion.CpM5gHzG.js";document.querySelectorAll(`.bp-stats dt`).forEach(t=>{let[,n,r,i]=/^(\D*)(\d+)(.*)$/.exec(t.textContent)??[];if(!r||Number(r)<3||i.includes(`/`))return;let a=document.createElement(`span`);a.dataset.count=r,a.textContent=r,t.replaceChildren(n,a,i),e(a)});
