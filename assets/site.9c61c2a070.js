@@ -164,7 +164,7 @@
       let m = document.getElementById(id);
       if (!no) { m?.remove(); e.removeAttribute('aria-invalid'); e.removeAttribute('aria-describedby'); return false; }
       if (!m) { m = document.createElement('span'); m.id = id; m.className = 'miss'; (host === e ? e.parentElement.matches('.ijr') ? e.parentElement : e : e).after(m); }
-      m.textContent = e.validity.typeMismatch ? 'Enter an address like name@company.com.' : e.dataset.m || 'Enter your email address.';
+      m.textContent = e.validity.typeMismatch ? 'Check this email address.' : e.dataset.m || 'Enter your email address.';
       e.setAttribute('aria-invalid', 'true'); e.setAttribute('aria-describedby', id);
       if (!e._w) { e._w = true; e.addEventListener('input', () => { if (e.getAttribute('aria-invalid') && e.checkValidity()) right.clear(e, id); }); }
       return true;
