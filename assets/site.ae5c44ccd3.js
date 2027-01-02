@@ -180,11 +180,11 @@
     const msg = $('.dlmsg', ask), btn = $('button', ask), label = btn.textContent;
     ask.addEventListener('submit', async (e) => {
       e.preventDefault(); if (btn.disabled || !right(ask)) return;
-      btn.disabled = true; btn.textContent = 'Sending…'; msg.textContent = '';
+      btn.disabled = true; btn.textContent = 'Sending…'; msg.textContent = ''; msg.classList.remove('ok');
       try {
         const r = await fetch(ask.getAttribute('action'), { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(ask)).toString() });
         if (!r.ok) throw new Error(r.status);
-        ask.reset(); msg.textContent = 'Thank you. We will write to you about your class.'; if (window.gtag) window.gtag('event', 'ai_classes_request');
+        ask.reset(); msg.textContent = 'Thank you. We will write to you about your class.'; msg.classList.add('ok'); if (window.gtag) window.gtag('event', 'ai_classes_request');
       } catch { msg.textContent = 'The form did not go through. Try again, or write to anne@brave-new.com.'; }
       btn.disabled = false; btn.textContent = label;
     });
