@@ -2907,7 +2907,7 @@ Figure: ChatGPT reached 100 million users in two months; Instagram needed two an
 | Facebook | 54 |
 | Twitter | 60 |
 
-Figure: AI Overviews went from 6% of queries to 25% in six months, then settled near 16%. The study publishes only these five months as figures in text; the gaps are real and the designer should plot points, not a smooth curve. Semrush reports the keywords triggering an Overview were 89% informational in October 2024 and 57% in October 2025.. Source: Semrush, AI Overviews study, 10M+ keywords, Semrush US desktop database, January to November 2025, updated 15 December 2025. Redrawn by Brave New Media.. Unit: % of queries.
+Figure: AI Overviews went from 6% of queries to 25% in six months, then settled near 16%. The study publishes only these five months as figures in text; the gaps are real. Semrush reports the keywords triggering an Overview were 89% informational in October 2024 and 57% in October 2025.. Source: Semrush, AI Overviews study, 10M+ keywords, Semrush US desktop database, January to November 2025, updated 15 December 2025. Redrawn by Brave New Media.. Unit: % of queries.
 
 | Month (2025) | % of queries with an AI Overview |
 |---|---|
@@ -3195,7 +3195,7 @@ The word "mere" was chosen with care. No reward was attached to the stimulus. No
 
 **The same mechanism operates on belief.** Hasher, Goldstein and Toppino showed in 1977 that statements repeated across sessions were rated as more likely to be true, regardless of whether they were [5]. The illusory truth effect is mere exposure applied to propositions. It has replicated as reliably as the original, and it is the part of this entry that marketing writing usually leaves out.
 
-**The mechanism is fluency.** The current explanation, set out most fully by Reber, Schwarz and Winkielman, is that repeated stimuli are processed more easily, that ease is experienced as a mild positive feeling, and that the feeling is attributed to the stimulus rather than to the ease [6]. Processing fluency has its own entry in this section. Mere exposure is its most studied case.
+**The mechanism is fluency.** The current explanation, set out most fully by Reber, Schwarz and Winkielman, is that repeated stimuli are processed more easily, that ease is experienced as a mild positive feeling, and that the feeling is attributed to the stimulus rather than to the ease [6]. [Processing fluency](/branding/processing-fluency-in-marketing/) has its own entry in this section. Mere exposure is its most studied case.
 
 ## The challenge
 
@@ -3333,7 +3333,7 @@ There is no single origin, which is the point of a canon. The works arrived from
 
 **From academic marketing.** Theodore Levitt's [Marketing Myopia](/branding/marketing-myopia/) in 1960 asked what business a company is really in [2]. David Aaker's Managing [Brand Equity](/principles/brand-equity/) in 1991 and Kevin Lane Keller's customer-based brand equity paper in 1993 turned the brand from a logo into an asset with a structure [3][4]. Andrew Ehrenberg, working from purchase panels since the 1950s, built the empirical floor that Byron Sharp's [How Brands Grow](/readings/how-brands-grow-byron-sharp/) stood on in 2010 [5].
 
-**From psychology.** Robert Zajonc showed in 1968 that exposure alone produces liking [6]. Kahneman and Tversky published prospect theory in 1979 [7]. Antonio Damasio argued in 1994 that emotion is part of the machinery of deciding [8]. Reber, Schwarz and Winkielman set out processing fluency in 2004 [9]. McClure and colleagues scanned people drinking cola in the same year [10].
+**From psychology.** Robert Zajonc showed in 1968 that exposure alone produces liking [6]. Kahneman and Tversky published prospect theory in 1979 [7]. Antonio Damasio argued in 1994 that emotion is part of the machinery of deciding [8]. Reber, Schwarz and Winkielman set out [processing fluency](/branding/processing-fluency-in-marketing/) in 2004 [9]. McClure and colleagues scanned people drinking cola in the same year [10].
 
 Nobody in the third group was writing about brands. Everybody in the first two groups now cites them.
 
