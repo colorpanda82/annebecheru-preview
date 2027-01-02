@@ -1,7 +1,7 @@
 {
   "name": "Brave New Hive",
   "short_name": "Hive",
-  "description": "A marketing pedia for brands in the age of AI.",
+  "description": "A marketing encyclopedia for brands in the age of AI.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#faf8fa",

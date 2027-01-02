@@ -804,7 +804,7 @@ Figure: Efficiency more than doubles when activation takes 30 to 50 percent of b
 | 30 to 50% | 1.3 |
 | Over 50% | 0.5 |
 
-Figure: Search returns grow by half after week 13; linear TV returns more than triple. On a 13-week window generic search (£2.29) out-earns linear TV (£1.82). Over 24 months the order reverses, £3.52 against £5.94. Across all media 58 percent of profit arrives after week 13 (Figure 16, p41). The window picks the winner.. Source: Thinkbox, Profit Ability 2: The New Business Case for Advertising, 2024, econometrics by Ebiquity, EssenceMediacom, Gain Theory, Mindshare and Wavemaker UK, n=141 brands and £1.8bn of UK media spend across 10 media and 14 categories, Figure 10 data summary p29 and Figure 11 data summary p31. Redrawn by Brave New Media.. Unit: £ profit per £1 spent.
+Figure: Search returns grow by half after week 13; linear TV returns more than triple. On a 13-week window generic search (£2.29) out-earns linear TV (£1.82). Over 24 months the order reverses, £3.52 against £5.94. Across all media 58 percent of profit arrives after week 13 (Figure 16, p41). The window picks the winner. The 58 percent is the report's own figure (Figure 16); it is not derived from the two returns shown here.. Source: Thinkbox, Profit Ability 2: The New Business Case for Advertising, 2024, econometrics by Ebiquity, EssenceMediacom, Gain Theory, Mindshare and Wavemaker UK, n=141 brands and £1.8bn of UK media spend across 10 media and 14 categories, Figure 10 data summary p29 and Figure 11 data summary p31. Redrawn by Brave New Media.. Unit: £ profit per £1 spent.
 
 | Channel | Profit ROI within 13 weeks (£ per £1) | Profit ROI over 24 months (£ per £1) | Multiplier |
 |---|---|---|---|
@@ -870,7 +870,7 @@ Sources:
 Source: https://bravenewhive.com/principles/aida/
 Date: 2026-08-12. Read: 11 min.
 
-AIDA claims that a buyer passes through attention, interest, desire and action in that order, and that a message should push them along it. The attribution to E. St. Elmo Lewis in 1898 rests on one uncited sentence in a 1925 textbook; the four steps first appear in salesmanship magazines of 1903 and 1904 under other names [1][3]. AIDA itself has never been tested. Its descendants have: a review of 250 studies found little support for any fixed sequence [7], and a seven-year test of 178 brands found the think-first order fitted 7 per cent of brands where any single order fitted [11]. Use AIDA as a checklist for one piece of copy. Stop using it as a map of how buyers move.
+AIDA claims that a buyer passes through attention, interest, desire and action in that order, and that a message should push them along it. The attribution to E. St. Elmo Lewis in 1898 rests on one uncited sentence in a 1925 textbook; the four steps first appear in salesmanship magazines of 1903 and 1904 under other names [1][3]. AIDA itself has never been tested. Its descendants have: a review of 250 studies found little support for any fixed sequence [7], and a seven-year test of 178 brands found the think-feel-do order AIDA assumes fitted 7 per cent of brands where any single order fitted [11]. Use AIDA as a checklist for one piece of copy. Stop using it as a map of how buyers move.
 
 ## Origin
 
@@ -892,7 +892,7 @@ Lavidge and Steiner (1961) turned the slogan into a measurement proposal. Their 
 
 The largest review is Vakratsas and Ambler (1999). They read more than 250 journal articles and books and concluded that "there is little support for any hierarchy, in the sense of temporal sequence, of effects" [7, abstract]. They proposed dropping the sequence and studying advertising in a space of affect, cognition and experience, with position set by context [7].
 
-The most direct test came twenty years later. Pauwels, Valenti, Srinivasan, Yildirim and Vanhuele modelled weekly data for 178 fast-moving consumer goods brands in 18 categories over seven years, with survey measures of cognition, affect and experience alongside sales [11]. Three results matter. A sequence does exist: for 94 per cent of brands an ordered model beat the simultaneous one, which fitted none of the 178 [11, p. 21]. The order is not AIDA's: among the 90 brands where one sequence was statistically best, affect came first in 42 per cent, and the think-feel-do order AIDA assumes fitted 6 brands, 7 per cent [11, Table 6]. And the last factor in whatever sequence operates explains 56 per cent of the sales variation attributable to the three, the first only 16 per cent [11, p. 25].
+The most direct test came twenty years later. Pauwels, Valenti, Srinivasan, Yildirim and Vanhuele modelled weekly data for 178 fast-moving consumer goods brands in 18 categories over seven years, with survey measures of cognition, affect and experience alongside sales [11]. Three results matter. A sequence does exist: for 94 per cent of brands an ordered model beat the simultaneous one, which fitted none of the 178 [11, p. 21]. The order is not AIDA's: among the 90 brands where one sequence was statistically best, affect came first in 59 per cent, and the think-feel-do order AIDA assumes fitted 6 brands, 7 per cent [11, Table 6]. And the last factor in whatever sequence operates explains 56 per cent of the sales variation attributable to the three, the first only 16 per cent [11, p. 25].
 
 Ehrenberg reached a similar shape by another route in 1974. His awareness, trial, reinforcement account holds that for established brands of frequently bought goods advertising's "main role is to reinforce feelings of satisfaction with brands already bought" [12]. The Ehrenberg-Bass Institute's position today, in Sharp's words: "The dominant way that advertising works is by refreshing, and occasionally building, memory structures that improve the chance of the brand being recalled and/or noticed in buying situations," and "most sales typically come from people who had not formed an intention" [13]. On this account there is no desire stage. There is memory, and there is the buying occasion.
 
@@ -928,7 +928,7 @@ The channel side of the picture is the same. McKinsey's B2B Pulse counted the di
 
 1. Write AIDA into the brief as a copy checklist for a single asset, nowhere else. Check: the brief's journey section cites something other than AIDA. 2. Remove any gate that withholds an offer until a prospect has consumed earlier-stage content. Check: every prospect can reach the offer from any first touch. 3. Measure cognition, affect and experience in the same quarterly survey wave and record which moves first for your brand. Check: all three sit in one instrument. 4. Set reach targets on the category, not the CRM. Check: the media plan states a share of category buyers reached, including non-customers. 5. Run two evaluation clocks: activation copy at three to six months, brand priming at three years. Check: each campaign line carries its window. 6. Before writing any message, write one line on what the audience will be attending to at the moment of exposure. Check: the line is in the creative brief. 7. Stop citing Lewis 1898. Cite Strong 1925 for the acronym and Dukesmith, Sheldon and Brown 1903 to 1904 for the sequence. Check: the deck footnote.
 
-Figure: Where one sequence fits best, feeling comes first in 42 per cent of brands; the think-feel-do order fits 7 per cent. The order AIDA assumes, think then feel then act, was the best-fitting sequence for 6 of the 90 brands where any single order won.. Source: Pauwels, Valenti, Srinivasan, Yildirim and Vanhuele, 2020, MSI Working Paper 20-139, Table 6, n = 178 brands, 18 categories, 7 years. Redrawn by Brave New Media.. Unit: brands.
+Figure: Where one sequence fits best, feeling comes first in 59 per cent of brands; the think-feel-do order fits 7 per cent. The order AIDA assumes, think then feel then act, was the best-fitting sequence for 6 of the 90 brands where any single order won. The rows shown are the six named orders, 86 of the 90.. Source: Pauwels, Valenti, Srinivasan, Yildirim and Vanhuele, 2020, MSI Working Paper 20-139, Table 6, n = 178 brands, 18 categories, 7 years. Redrawn by Brave New Media.. Unit: brands.
 
 | Item | brands |
 |---|---|
@@ -4264,8 +4264,6 @@ Live retrieval fired twice. Both times it was a fresh, contested topic: AI searc
 
 On the retrievable brand question, all sixteen grounded citations were real pages, and the mix was instructive. Two platform vendors, two trade publications, two software companies that use the word as a product name, seven small agency and consultant blogs, one Medium post. Small, recently published explainers sat beside the vendors. That is the opening. A new page on a contested topic can enter an answer inside an update cycle. The method and the full table are in [our citation study](/research/how-ai-engines-answer-marketing-questions/), including the limits: one engine, one sample per question.
 
-[VIDEO: a talk or explainer on how AI search assembles answers; Anne to choose]
-
 ## Generative engine optimization and answer engine optimization
 
 Two named practices sit inside AI SEO. They are used almost interchangeably now, and the work behind them is the same work.
@@ -4288,7 +4286,7 @@ Where people separate the two terms, AEO is about the direct answer and GEO abou
 
 Retrievability is not a marketing invention. It comes from information retrieval, the research field behind search engines, where Leif Azzopardi and Vishwa Vinay proposed it in 2008 as a measure of how easily a document can be surfaced by a retrieval system. Applied to a company it asks something blunter: when a buyer asks for the category, does the name come back.
 
-A retrievable brand is one that AI assistants and search engines can find, name and describe correctly when a buyer asks a question. It is built from clear definitions, named frameworks, sourced facts and consistent descriptions repeated across every public source a model reads. Brave New, which publishes the Hive, uses [retrievable brand](https://brave-new.com/retrievable-brand/) as the name of its method, and that page carries the pillars and the measurement in full.
+A retrievable brand is one that AI assistants and search engines can find, name and describe correctly when a buyer asks a question. It is built from clear definitions, named frameworks, sourced facts and consistent descriptions repeated across every public source a model reads. Brave New, which publishes the Hive, uses [retrievable brand](/ai-marketing/what-is-a-retrievable-brand/) as the name of its method, and that page carries the pillars and the measurement in full.
 
 ## The mini-story: what a brand does inside a head
 
@@ -4464,7 +4462,7 @@ The commercially important point is that you do not get to choose which path run
 
 We tested this rather than assuming it. In September 2026 we put eight marketing questions to a live engine with search grounding and checked, for each one, whether it retrieved.
 
-It retrieved for two. The other six were answered from the model's existing knowledge, with no search performed. The pattern was consistent: questions about current AI search topics and about reference sites triggered retrieval, while evergreen questions about principles, history and theory did not.
+It retrieved for two. The other six were answered from the model's existing knowledge, with no search performed. The pattern was consistent: questions about current AI search topics and about reference sites triggered retrieval, while evergreen questions about principles, history and theory did not. When we repeated the test in January 2027, on a newer model, the engine retrieved for all eight.
 
 That has a direct consequence. For a category where buyers ask evergreen questions, optimising pages will not move the answer, because no page is being read. The work is slower and sits upstream: getting described, accurately and repeatedly, in sources that will be in the next training set.
 
@@ -4480,7 +4478,7 @@ That is a weaker statement than most of the industry makes, and it is the honest
 
 ## The citation problem nobody mentions
 
-When we checked every source the engine named across those eight questions, of the 53 URLs it listed rather than retrieved, 17 existed, 15 blocked automated checking, and 21 did not exist at all.
+When we checked every source the engine named across those eight questions, of the 53 URLs it listed rather than retrieved, 17 existed, 15 blocked automated checking, and 21 did not exist at all. In January 2027, with a search behind every answer, 12 of the 54 sources it listed still did not exist.
 
 Roughly two in five of the sources it cited were not real. They looked plausible: correct domains, sensible paths, titles that fit the claim. They simply were not there.
 
@@ -5409,98 +5407,70 @@ Original studies from the Hive: how AI engines answer marketing questions, what 
 ### How AI engines answer marketing questions: a citation study
 
 Source: https://bravenewhive.com/research/how-ai-engines-answer-marketing-questions/
-Date: 2026-09-14. Read: 5 min.
+Date: 2027-01-02. Read: 2 min.
 
-We asked a live AI engine eight marketing questions and checked every source it named. It performed a live search for two of them. Of the sources it listed for the rest, 21 did not exist. This is our own test, run on one engine on one day, and the method and its limits are below.
+We asked a live AI engine eight marketing questions and checked every source it listed. It searched the web for all eight, and 12 of the 54 sources it listed do not exist.
 
 <div class="method">
 
 ## Method
 
-**Date.** 14 September 2026. **Engine.** Gemini, gemini-3-flash-preview, with Google Search grounding enabled. **Sample.** One answer per question. Eight questions. US English. **Check.** Every URL the model named was requested and its HTTP status recorded. Working files: the listed sources, the status check per URL, the resolved grounding redirects, and the grounded page titles. **Not sampled.** ChatGPT, Perplexity and Google AI Mode.
+**Date.** 2 January 2027. **Engine.** Gemini, gemini-3.8-flash, with Google Search switched on. **Sample.** Eight questions, one answer per question, in English. **Check.** We opened every link the engine listed, and every page its search returned. **Not sampled.** ChatGPT, Perplexity and Google AI Mode.
 
-That is a small sample and we are not going to pretend otherwise. One engine, one country, one day, one answer per prompt. Read it as a first cut that produced a clear enough signal to be worth reporting, not as a measurement of AI search in general.
+This is a small sample: one engine, one day, one answer per question. Read it as a first signal, not as a measurement of AI search in general.
 
 </div>
 
-## Finding 1. The engine usually did not look anything up
+## Finding 1. The engine searched every time
 
-Live retrieval fired for two of the eight questions.
+All eight questions triggered a live search, from the basic principles of marketing to songs about advertising.
 
-The two were "is there a marketing encyclopedia or wiki" and "what is a [retrievable brand](/ai-marketing/what-is-a-retrievable-brand/)". Both are questions about current, contested, fast-moving topics.
+## Finding 2. It searched, and still got addresses wrong
 
-The six where it did not search were basic principles of marketing, the history of marketing and advertising, neuromarketing studies, building a B2B brand for AI search, movies about marketing, and songs about advertising. Those were answered from the model's training data, with no search performed.
+The search itself returned 94 results, and none of them led to a missing page. The errors appeared when the engine wrote its own list of sources at the end of the answer.
 
-The split is not random. Evergreen knowledge gets answered from memory. Fresh and contested topics get looked up.
+None of the 12 missing addresses was among the pages the search had returned. Ten of them named a website that was in the results, with a page address that was not.
 
-## Finding 2. When it does not look, it invents the sources
+## What changed since September 2026
 
-This is the part that should change how people read AI citation reports.
+We first ran this test on 14 September 2026, on an earlier Gemini model. That time the engine searched for two of the eight questions, and 21 of the 53 sources it listed did not exist.
 
-Where retrieval did not fire, the engine still produced a list of sources. Those lists looked entirely ordinary: real domains, plausible paths, titles that fit the claim.
+The two runs are not a strict comparison. The model is different, and the topics are the same but the exact wording of the questions may differ.
 
-We checked all of them. Across the questions where sources were listed rather than grounded, 21 URLs returned 404 or failed to resolve, 17 existed, and 15 blocked automated checking so could not be confirmed either way.
+## What this means if you want to be cited
 
-Roughly two in five of the checkable sources were not real.
+A page on a classic topic can now enter the answer. In September this engine answered those questions from memory. In January it looked them up.
 
-The worst case was songs about advertising and consumerism: of eight sources listed, one existed and six did not. No page anywhere owns that answer, so the model filled the gap with plausible-looking addresses.
-
-By contrast, the question where retrieval did fire properly, "what is a retrievable brand", returned 16 grounded citations and all 16 existed.
-
-So the pattern is clean. Grounded answers cite real pages. Ungrounded answers produce a bibliography that looks like research and is not.
-
-## Finding 3. Who owns the answers that are grounded
-
-For "what is a retrievable brand", the 16 real citations broke down as two platform vendors, two trade publications, two companies using the term as a product name, seven small agency or consultant blogs, and one Medium post.
-
-Not a single established marketing institution. The term is being defined in public by whoever wrote a definition-first explainer with question headings and a date on it.
-
-Every cited page shared that shape.
-
-## What this means if you are trying to be cited
-
-**Establish whether the engine retrieves for your category before spending anything.** If it answers from memory, page-level work does not reach it, and the lever is third party mention over a much longer timescale.
-
-**Check citation reports before believing them.** If a tool shows your brand cited in AI answers, click the URLs. Some proportion of them may not exist.
-
-**Definition-first pages with question headings and visible dates are what got cited** in the one grounded answer we could analyse in depth. That is a sample of one answer and should be treated as a hypothesis rather than a rule.
-
-## Limitations, stated plainly
-
-One engine. One day. One sample per question. No statistical claim is being made and none should be read in. Engines change retrieval behaviour without announcing it, and this test will need repeating before any of it can be called a trend.
-
-We publish it because the direction was strong enough to be useful and because nobody else seems to be checking whether the citations are real.
+Open the links before you believe a citation report. A real website name does not mean the page exists.
 
 ## If you run the company rather than the marketing
 
-One instruction from this, and it costs nothing.
+If someone shows you a report saying AI cites your brand, ask them to open three of the links in front of you.
 
-If anyone shows you a dashboard reporting that your brand is being cited in AI answers, ask them to open three of the citations in front of you. In our test roughly two in five of the checkable sources did not exist.
+## Limits
 
-A citation report is not evidence until somebody has clicked the links. That is not a criticism of any particular tool, it is a property of how these systems produce source lists when they have not actually searched.
+One engine, one day, one answer per question. "Could not be confirmed" means the site blocked the check, failed to load, or sent us to a login or home page. Engines change how they search without announcing it, so we will repeat the test.
 
-The second question worth asking: does the engine look anything up when our buyers ask their questions, or does it answer from memory? If it answers from memory, then any programme of website changes is addressed to a mechanism that is not running, and the honest route is slower and mostly involves other people writing about you.
+Figure: Of the 54 sources the engine listed, 12 do not exist. Source: Gemini with Google Search, one answer per question, 2 January 2027. Brave New Hive original research.. Unit: sources.
 
-Figure: Six of eight marketing questions were answered with no live search at all. Evergreen marketing knowledge comes out of training data. Only the fresh and contested topics triggered a search.. Source: Gemini with Google Search grounding, one answer per question, 14 September 2026. Brave New Hive original research.. Unit: live retrieval fired, yes or no.
-
-| Question | live retrieval fired |
+| Item | Sources |
 |---|---|
-| Basic principles of marketing | no |
-| History of marketing and advertising | no |
-| What is neuromarketing, best studies | no |
-| Build a B2B brand for AI search | no |
-| Best movies and series about marketing | no |
-| Songs about advertising and consumerism | no |
-| Is there a marketing encyclopedia or wiki | yes, 5 searches |
-| What is a retrievable brand | yes, 4 searches |
+| Exist | 30 |
+| Could not be confirmed | 12 |
+| Do not exist | 12 |
 
-Figure: Of the 53 sources the engine named from memory, 21 do not exist. Roughly two in five of the checkable sources were not real. They had correct domains, sensible paths and titles that fitted the claim.. Source: Gemini with Google Search grounding, one answer per question, 14 September 2026; each URL requested by hand. Brave New Hive original research.. Unit: URLs.
+Figure: The missing addresses, by question. Source: Gemini with Google Search, one answer per question, 2 January 2027. Brave New Hive original research.. Unit: sources.
 
-| Item | URLs |
-|---|---|
-| Exist | 17 |
-| Blocked the check, unverified | 15 |
-| Do not exist | 21 |
+| Question | Listed | Exist | Could not be confirmed | Do not exist |
+|---|---|---|---|---|
+| Basic principles of marketing | 4 | 2 | 1 | 1 |
+| History of marketing and advertising | 6 | 2 | 2 | 2 |
+| Neuromarketing, best studies | 5 | 2 | 3 | 0 |
+| Build a B2B brand for AI search | 14 | 10 | 3 | 1 |
+| Movies and series about marketing | 8 | 6 | 2 | 0 |
+| Songs about advertising and consumerism | 4 | 1 | 1 | 2 |
+| Is there a marketing encyclopedia or wiki | 5 | 4 | 0 | 1 |
+| What is a retrievable brand | 8 | 3 | 0 | 5 |
 
 ### How the AI search vocabulary moved in a year
 
