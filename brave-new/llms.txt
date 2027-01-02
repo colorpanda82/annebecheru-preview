@@ -15,9 +15,9 @@ Brave New Media is a global B2B marketing strategy, branding and communications 
 - [The Journal archive](https://brave-new.com/journal/): Every issue of The Brave New Business Journal. One thing happening in the world, turned into a marketing decision, every Tuesday.
 - [Contact](https://brave-new.com/contact/): Tell us the position you are defending, or the one you want. We reply from a real address.
 - [Services](https://brave-new.com/services/): B2B marketing strategy and communications: positioning, AI search visibility and lead systems, built in your own stack.
-- [About](https://brave-new.com/about/): Brave New Media was founded by Anne Becheru in Romania in 2017 and works with clients worldwide. Who runs it and how the work is done.
+- [About](https://brave-new.com/about/): Brave New Media was founded by Anne Becheru in 2017 and works with clients worldwide. Who runs it and how the work is done.
 - [AI Growth](https://brave-new.com/ai-growth/): Brave New helps B2B organisations grow sales with AI, trains teams in practical AI classes and builds AI agents that take over repetitive work.
-- [The audit](https://brave-new.com/audit/): Send your website. Three days later you get one free page: where you stand, and the three moves that would change it, ranked. Yours to keep, either way.
+- [The audit](https://brave-new.com/audit/): Send your website. Our AI agents do the reading a traditional agency spends its first phase on. Our team reviews the result. You get three decisions, ranked, that unblock what you do next.
 - [Privacy & cookie policy](https://brave-new.com/privacy/): What Brave New Media collects when you use this site, why, and how to get it removed.
 - [Terms & conditions](https://brave-new.com/terms/): The terms covering use of the Brave New Media website, the Journal and the audit request.
 
@@ -28,8 +28,8 @@ Brave New Media is a global B2B marketing strategy, branding and communications 
 - [Why ROI is the wrong number to set a marketing budget by](https://brave-new.com/blog/why-roi-is-the-wrong-number-to-set-a-marketing-budget/): A high return on investment can sit next to a shrinking profit. What Les Binet said in Cannes, what his data shows, and how to set the budget instead.
 - [What a day at Moonshots Live said about how the next decade gets sold](https://brave-new.com/blog/moonshots-live-how-the-next-decade-gets-sold/): After this you will know why every speaker in the room was selling a position rather than a product, and why one line about agents choosing tools should change what a B2B brand publishes this quarter.
 - [What San Francisco was selling during Dreamforce week](https://brave-new.com/blog/what-san-francisco-was-selling-during-dreamforce-week/): After this you will know why one campaign about death outperformed a highway full of return-on-investment claims, which ROI claim survived the check, and what the difference costs a brand whose buyers ask an AI assistant first.
-- [Priced In #2: What the Hell Happened to Lululemon](https://brave-new.com/blog/what-the-hell-happened-to-lululemon/): Nike stopped paying for attention. Lululemon kept the attention and had nothing to give it, which is the more expensive of the two mistakes and the one almost nobody sees coming.
-- [Priced In #1: What the Hell Happened to Nike](https://brave-new.com/blog/what-the-hell-happened-to-nike/): The brand crash came first. The stock crash was the market catching up. I have been a Nike person my whole life, so let me be exact about the order of events, and about the decision that will land on your desk this budget season wearing a much friendlier name.
+- [Priced In #2: What the hell happened to Lululemon](https://brave-new.com/blog/what-the-hell-happened-to-lululemon/): Nike stopped paying for attention. Lululemon kept the attention and had nothing to give it, which is the more expensive of the two mistakes and the one almost nobody sees coming.
+- [Priced In #1: What the hell happened to Nike](https://brave-new.com/blog/what-the-hell-happened-to-nike/): The brand crash came first. The stock crash was the market catching up. I have been a Nike person my whole life, so let me be exact about the order of events, and about the decision that will land on your desk this budget season wearing a much friendlier name.
 - [Is bravery worth more than brains? What the data says](https://brave-new.com/blog/is-bravery-worth-more-than-brains-risk-taking-vs-intelligence/): IQ predicts income but not wealth, ability plateaus at the top in one contested study, and entrepreneurs are both smart and rule-breaking. What the evidence says about risk and success.
 - [You cannot see risk. You can only see the price.](https://brave-new.com/blog/you-cannot-see-risk-only-the-price-how-risk-gets-priced/): Risk is invisible before and after the event. Why buyers price your risk into your quote, why discounting signals danger, and what to charge for instead.
 - [More things can happen than will happen](https://brave-new.com/blog/more-things-can-happen-than-will-happen-how-to-think-about-risk/): Every marketing plan presents one number. Howard Marks's four rules on risk explain why that number is the least useful thing in the deck, and what to plan against instead.
@@ -42,7 +42,7 @@ Brave New Media is a global B2B marketing strategy, branding and communications 
 
 ## Case studies
 
-- [Four markets, one voice, built from zero](https://brave-new.com/case-studies/four-markets-one-voice-supply-chain-go-to-market/): Supply chain go-to-market case study. Category presence built from zero in two months.
+- [Four markets, one voice, built from zero](https://brave-new.com/case-studies/four-markets-one-voice-supply-chain-go-to-market/): Supply chain go-to-market case study. From zero to a category presence in two pilot markets, in the first two months after the campaign launch.
 - [Five projects, one voice, one launch from zero](https://brave-new.com/case-studies/five-projects-one-voice-residential-launch/): Residential developer launch case study. A launch scaled more than ninefold in three months.
 - [A movement, turned into an institution](https://brave-new.com/case-studies/a-movement-turned-into-an-institution/): Physician membership platform case study. Adopters grew around 50% a month for three consecutive months.
 

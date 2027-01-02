@@ -28,7 +28,7 @@
 ## AI classes
 
 - [AI classes](https://annebecheru.com/ai-classes/): hands-on AI classes for companies, teams, organisations and entrepreneurs
-- [The curriculum: 11 modules](https://annebecheru.com/ai-classes/curriculum/)
+- [The curriculum: seven sessions, and the Executive programme](https://annebecheru.com/ai-classes/curriculum/)
 - [Why company AI training fails, and what works instead](https://annebecheru.com/ai-classes/why-ai-training-fails/): 2026 data, 13 sources
 - [AI classes FAQ](https://annebecheru.com/ai-classes/faq/)
 - [Case study: bringing AI to the faculties, November 2026](https://annebecheru.com/ai-classes/case-study/)

@@ -335,7 +335,7 @@ If your position is "cheapest", little of this will help: the assistants will fi
 
 Brave New Media is a global B2B marketing strategy, branding and communications agency founded by Anne Becheru. Strategy leads. Execution is run by an always-on agentic system.
 
-AI search visibility is one of our <a href="/services/">eight services</a>. Every engagement starts with the Audit: three days, one page, three decisions ranked. The Audit is free. <a href="/audit/">Book the Audit</a>.
+AI search visibility is one of our <a href="/services/">eight services</a>. Every engagement starts with the Audit. The Audit gives you three decisions, ranked, that unblock what you do next. The Audit is free. <a href="/audit/">Book the Audit</a>.
 
 ## Questions people ask
 
@@ -415,7 +415,7 @@ His line is also the title of the report he wrote with Will Davis for the IPA, t
 
 It is a sign that the money was spent efficiently. Whether the company made more money is a separate question.
 
-The report compares advertising cases in the IPA Databank before and after Covid. Media ROI rose from £3.07 to £3.15 for every £1 spent, a rise of 4%. Over the same period the profit those campaigns generated fell from £33 million to £29 million in 2024 prices, a fall of 11% (Go Big or Go Home, p. 5).
+The report compares advertising cases in the IPA Databank before and after Covid. Media ROI rose from £3.07 to £3.15 for every £1 spent, a rise the report gives as 4%. Over the same period the profit those campaigns generated fell from £33 million to £29 million in 2024 prices, a fall it gives as 11% (Go Big or Go Home, p. 5).
 
 <figure class="artfig">
   <img src="/uploads/chart-roi-1-roi-up-profit-down.png" alt="Bar chart. Media ROI rose 4% and the profit generated fell 11% between 2018-20 and 2022-24." width="1920" height="668" loading="lazy" decoding="async" />
@@ -553,7 +553,7 @@ That is why we report to clients in the terms a finance lead uses: pipeline, cos
 
 Brave New Media is a global B2B marketing strategy, branding and communications agency founded by Anne Becheru. Strategy leads. Execution is run by an always-on agentic system.
 
-Every engagement starts with the Audit: three days, one page, three decisions ranked. The Audit is free. <a href="/audit/">Book the Audit</a>.
+Every engagement starts with the Audit. The Audit gives you three decisions, ranked, that unblock what you do next. The Audit is free. <a href="/audit/">Book the Audit</a>.
 
 ## Questions people ask
 
@@ -895,7 +895,7 @@ Attack a practice instead of a competitor. Crosby's claim was about a pricing mo
 
 ---
 
-## Priced In #2: What the Hell Happened to Lululemon
+## Priced In #2: What the hell happened to Lululemon
 
 https://brave-new.com/blog/what-the-hell-happened-to-lululemon/ · 2026-09-10
 
@@ -1106,7 +1106,7 @@ Suggest the next one. Reply with a company whose share price and marketing behav
 
 ---
 
-## Priced In #1: What the Hell Happened to Nike
+## Priced In #1: What the hell happened to Nike
 
 https://brave-new.com/blog/what-the-hell-happened-to-nike/ · 2026-09-09
 
